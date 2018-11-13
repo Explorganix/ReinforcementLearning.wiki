@@ -1,1 +1,1 @@
-[YouTube](https://www.youtube.com/watch?v=_9Ur8-yuPGo&t=1494s)
+[![Reinforcement Learning Agent Demo](https://img.youtube.com/vi/_9Ur8-yuPGo&t/0.jpg)](https://www.youtube.com/watch?v=_9Ur8-yuPGo&t=1494s)
